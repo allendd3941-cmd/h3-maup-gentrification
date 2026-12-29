@@ -1,0 +1,9 @@
+# 原始資料和輸出都不進版本庫，取得方式見 docs/資料需求.md
+data/
+output/
+*.pdf
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/

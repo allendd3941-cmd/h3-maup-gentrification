@@ -1,0 +1,15 @@
+name: test
+on:
+  push:
+    paths: [maup/**, tests/**, config/**, pyproject.toml, uv.lock, .github/workflows/test.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: curl -LsSf https://astral.sh/uv/install.sh | sh
+      - run: uv run pytest -q

@@ -1,0 +1,7 @@
+# 輸入檔和輸出的位置，相對於專案根目錄。檔案換名字或放在別處時改這裡。
+stats_pack = "data/01_原始資料/1222統計資料包"
+supplement = "data/01_原始資料/補充資料_20261226"
+downloads = "data/01_原始資料/下載暫存"
+builtup = "data/01_原始資料/105109建成地變化shp/105t109BCz18.shp"
+weights = "config/weights.csv"
+output = "output"

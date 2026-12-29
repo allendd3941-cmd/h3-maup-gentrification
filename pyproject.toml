@@ -1,0 +1,30 @@
+[project]
+name = "maup"
+version = "1.0.0"
+description = "仕紳化與建成地變遷的空間關聯：H3 網格轉換、Lee's L 與 MAUP 檢驗"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scipy>=1.12",
+  "geopandas>=1.0",
+  "shapely>=2.0",
+  "pyogrio>=0.9",
+  "pyproj>=3.6",
+  "h3>=4.1",
+  "openpyxl>=3.1",
+  "pyreadstat>=1.3.9",
+  "pymupdf>=1.24",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "esda>=2.6", "libpysal>=4.10"]
+
+# 不安裝成套件：專案路徑有中文時，Windows 的 .pth 會解碼失敗
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::PendingDeprecationWarning"]
